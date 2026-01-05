@@ -613,6 +613,6 @@ def health_check():
     })
 
 if __name__ == '__main__':
-    port = int(os.environ.get('PORT', 8000))
+    port = int(os.environ.get('PORT', 5000))
     # Use socketio.run instead of app.run for WebSocket support
     socketio.run(app, host='0.0.0.0', port=port, debug=os.getenv('FLASK_DEBUG', False))
