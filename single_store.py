@@ -5,11 +5,11 @@ import google.generativeai as genai
 import re
 
 # Configure Gemini
-genai.configure(api_key=os.getenv('GEMINI_API_KEY','AIzaSyD_4AkxDFSc7_hnX5bQIDiMOY-ubo1eYwo'))
+genai.configure(api_key=os.getenv('GEMINI_API_KEY'))
 
 # Tinybird configuration
-TINYBIRD_PIPE_URL = os.getenv('TINYBIRD_PIPE_URL','https://api.tinybird.co/v0/pipes/main_pipe.json')
-TINYBIRD_TOKEN = os.getenv('TINYBIRD_TOKEN','p.eyJ1IjogIjkzMjUyNDg1LTIwNzAtNDg0Ny04ODQ3LTQxMzIzOWI1Y2I1MCIsICJpZCI6ICJkNWVhZTVkYS1hYjE3LTQyNzItYWQxNC05M2UwYzQ3ZDg4MGYiLCAiaG9zdCI6ICJldV9zaGFyZWQifQ.14SW0k4hgZXyQRlNwuLajHzRcCWl82NhZ2JPUSR7CbU')
+TINYBIRD_PIPE_URL = os.getenv('TINYBIRD_PIPE_URL')
+TINYBIRD_TOKEN = os.getenv('TINYBIRD_TOKEN')
 
 # Initialize Gemini model
 model = genai.GenerativeModel('gemini-2.0-flash')
